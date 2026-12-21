@@ -127,7 +127,7 @@ input,textarea,select{width:100%;padding:11px 13px;border-radius:12px;border:1px
 const SHEET_LINK = 'https://docs.google.com/spreadsheets/d/1f0V1Zef9-V0zS3kamFAqbz21o8eZzrHh9qt2tKVBG18/edit';
 const EXCEL_FILE = 'products.xlsx';
 // Paste your Google Apps Script web app link (the /exec link) here to reduce stock automatically when an order is placed.
-const ORDER_API = '';
+const ORDER_API = 'https://script.google.com/macros/s/AKfycbwaBvuwbvrIY2FUr4K30iFUlaXz11MEOSRGZOhKVKQU4rGR-aXHsHSyJyvr8DjjUvdPlg/exec';
 const fixImg = u => { u = String(u||'').trim(); const m = u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:export=\w+&)?id=)([\w-]+)/); return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w1200' : u; };
 let S = {}, P = [], B = [], cat = 'All', cur = 0, timer, order = null;
 const $ = id => document.getElementById(id);
